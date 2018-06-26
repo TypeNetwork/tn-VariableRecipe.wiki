@@ -1,0 +1,1 @@
+https://docs.microsoft.com/en-us/typography/opentype/spec/#opentype-specification-version-182
